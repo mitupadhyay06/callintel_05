@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --animate-marquee: marquee linear 12s infinite;
+  --font-outfit: "Outfit", sans-serif;
+  --font-inter:  "Inter", sans-serif;
+  --font-inter: "Inter", sans-serif;
+  --animate-lineicon: lineicon linear 3s infinite;
+  --animate-Aiicon: Aiicon linear 3s infinite;
+  --animate-voiceicon:voiceicon linear 2s infinite;
+  --animate-callnow: callnow linear 1.5s infinite;
+}
+@keyframes marquee {
+  0% {
+    transform: translatex(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+@keyframes lineicon {
+  0% {
+    transform: translateX(0px);
+  }
+  50% {
+    transform: translateX(9px);
+  }
+  100% {
+    transform: translateX(0px);
+  }
+}
+@keyframes Aiicon {
+  0% {
+    transform: translatey(-14px);
+  }
+  50% {
+    transform: translatey(-0px);
+  }
+  100% {
+    transform: translatey(-14px);
+  }
+}
+
+@keyframes voiceicon {
+  0%{
+    transform: scaleX(1);
+  }
+  50%{
+    transform: scaleX(1.2);
+  }
+  100%{
+    transform: scaleX(1);
+  }
+}
+
+@keyframes callnow {
+  0%{
+    transform: translateY(-5px);
+  }
+  50%{
+    transform: translateY(0px);
+  }
+  100%{
+    transform: translateY(-5px);
+  }
+}
